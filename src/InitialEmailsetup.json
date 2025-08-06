@@ -1,0 +1,962 @@
+[
+  {
+    "id": "e9a2b1a0-d8e7-4b6e-8f9a-0c1d2e3f4a5b",
+    "Text": "Jeff, Let's not put the specifics of the Raptor structuring in email. Can we meet tomorrow at 10 AM to discuss this face-to-face? I'll book a room. Please don't forward this. Regards, Andy.",
+    "Metadata": {
+      "Category": "Secrecy",
+      "Classification": "Non-complaint",
+      "From": "andrew.fastow@enron.com",
+      "To": "jeff.skilling@enron.com"
+    }
+  },
+  {
+    "id": "f8c7b6d5-a4e3-4f2c-b1d0-1e2f3a4b5c6d",
+    "Text": "Team, We need to get the West Power index to close higher on Friday. Let's look at scheduling some 'ancillary services' trades for Thursday afternoon. Coordinate with Tim on the specifics. We need to show strong quarterly numbers. Let's make it happen.",
+    "Metadata": {
+      "Category": "Market Manipulation / Misconduct",
+      "Classification": "Non-complaint",
+      "From": "greg.whalley@enron.com",
+      "To": "west_traders@enron.com"
+    }
+  },
+  {
+    "id": "0d9e8f7a-b6c5-4d4a-a3b2-2c1d0e9f8a7b",
+    "Text": "To whom it may concern, I am writing to formally complain about the conduct of my manager, Mr. Bill Johnson. His behavior has created a hostile work environment, and my previous attempts to address this with him directly have been dismissed. I request an immediate intervention from HR.",
+    "Metadata": {
+      "Category": "Complaints",
+      "Classification": "Complaint",
+      "From": "susan.miller@enron.com",
+      "To": "hr.department@enron.com"
+    }
+  },
+  {
+    "id": "1c8d7e6b-a5b4-4c3b-b2a1-3d0e9f8a7b6c",
+    "Text": "All, Effective immediately, any communication regarding Project Nightingale is to be conducted via phone call only. Do not use email for any discussion related to its financials or partners. Please acknowledge receipt of this directive.",
+    "Metadata": {
+      "Category": "Change in communication",
+      "Classification": "Non-complaint",
+      "From": "steven.kean@enron.com",
+      "To": "project_nightingale_team@enron.com"
+    }
+  },
+  {
+    "id": "2b7c6d5a-94a3-4b2a-a190-4e9f8a7b6c5d",
+    "Text": "Mr. Lay, I am writing to you as a concerned employee regarding certain accounting practices related to the LJM partnerships. I have noticed irregularities that seem designed to hide debt and inflate earnings. I believe these practices pose a significant threat to the company's financial stability and reputation.",
+    "Metadata": {
+      "Category": "Employee ethics",
+      "Classification": "Complaint",
+      "From": "sherron.watkins@enron.com",
+      "To": "kenneth.lay@enron.com"
+    }
+  },
+  {
+    "id": "3a6b5c49-8392-4a19-b08f-5d8e7f6a5b4c",
+    "Text": "Mark, Has the 'success fee' for our contact at the energy commission been processed? He was instrumental in getting the deregulation motion passed. We need to ensure he's taken care of as discussed. Let me know the status.",
+    "Metadata": {
+      "Category": "Market Bribery",
+      "Classification": "Non-complaint",
+      "From": "kevin.hannon@enron.com",
+      "To": "mark.koenig@enron.com"
+    }
+  },
+  {
+    "id": "495a4b38-7281-4908-a_f_7e-6c7d6e5f4a3b",
+    "Text": "Lou, Call my mobile. Don't reply to this email. Urgent.",
+    "Metadata": {
+      "Category": "Secrecy",
+      "Classification": "Non-complaint",
+      "From": "greg.whalley@enron.com",
+      "To": "louise.kitchen@enron.com"
+    }
+  },
+  {
+    "id": "58493a27-6170-48f7-9e6d-7b6c5d4e392a",
+    "Text": "All Traders, Please find attached the mandatory annual review of the company's Code of Conduct. A signed acknowledgment form is due to Legal by EOD Friday. Your trading access may be suspended for non-compliance. Thanks, Mark.",
+    "Metadata": {
+      "Category": "Employee ethics",
+      "Classification": "Non-complaint",
+      "From": "mark.taylor@enron.com",
+      "To": "all_traders@enron.com"
+    }
+  },
+  {
+    "id": "67382916-506f-47e6-8d5c-8a5b4c3d2819",
+    "Text": "Can we get an update on 'Grandma Millie'? The plan is to have her take a big fall tomorrow around noon. Let's make sure all our positions are set to capitalize on the price swing. Confirm.",
+    "Metadata": {
+      "Category": "Market Manipulation / Misconduct",
+      "Classification": "Non-complaint",
+      "From": "tim.belden@enron.com",
+      "To": "west_desk@enron.com"
+    }
+  },
+  {
+    "id": "76271805-4f5e-46d5-9c4b-994a3b2c1708",
+    "Text": "IT Department, This is my third request to have my computer fixed. The system crashes constantly, and I am unable to perform my duties effectively. My ticket number is #88123. If this is not resolved by tomorrow, I will be forced to escalate this to my director.",
+    "Metadata": {
+      "Category": "Complaints",
+      "Classification": "Complaint",
+      "From": "james.smith@enron.com",
+      "To": "it.support@enron.com"
+    }
+  },
+  {
+    "id": "851607f4-3e4d-45c4-8b3a-a8392a1b06f7",
+    "Text": "Andy, The paperwork for the 'special purpose entity' is ready. I've used the template we discussed. It should obscure the asset origin sufficiently. Let me know when you want to review it. Best to do it on my machine.",
+    "Metadata": {
+      "Category": "Secrecy",
+      "Classification": "Non-complaint",
+      "From": "ben.glisan@enron.com",
+      "To": "andrew.fastow@enron.com"
+    }
+  },
+  {
+    "id": "9405f6e3-2d3c-44b3-9a29-b728190a_f_6e",
+    "Text": "Hi All, Please note that a new document retention policy will be automatically enforced starting next Monday. All emails older than 90 days will be permanently deleted unless explicitly archived. Please manage your mailboxes accordingly.",
+    "Metadata": {
+      "Category": "Change in communication",
+      "Classification": "Non-complaint",
+      "From": "it.announcements@enron.com",
+      "To": "all.employees@enron.com"
+    }
+  },
+  {
+    "id": "a3f4e5d2-1c2b-43a2-8918-c61708f9e5d_f_",
+    "Text": "The consulting invoice from our 'friend' at the trading desk just came in. It's higher than we agreed. Can you talk to him? We need him on our side for the next round of bids, so tread carefully, but we can't let the costs spiral.",
+    "Metadata": {
+      "Category": "Market Bribery",
+      "Classification": "Non-complaint",
+      "From": "dave.delainey@enron.com",
+      "To": "john.lavorato@enron.com"
+    }
+  },
+  {
+    "id": "b2e3d4c1-0b1a-4291-b807-d506f7e8d4c_e_",
+    "Text": "Legal Team, I need to report a potential violation of company policy. I've witnessed members of the international desk sharing confidential bid information with supposedly competing firms. This feels highly unethical and potentially illegal.",
+    "Metadata": {
+      "Category": "Employee ethics",
+      "Classification": "Complaint",
+      "From": "sandra.white@enron.com",
+      "To": "legal.compliance@enron.com"
+    }
+  },
+  {
+    "id": "c1d2e3b0-f_a_09-4180-a_f_96-e4f5e6d7c3b_d_",
+    "Text": "Let's create some phantom congestion on the main California power line for a few hours. That should spike the spot price enough for us to unload our forward contracts at a premium. Get it done.",
+    "Metadata": {
+      "Category": "Market Manipulation / Misconduct",
+      "Classification": "Non-complaint",
+      "From": "bill.williams@enron.com",
+      "To": "california_desk@enron.com"
+    }
+  },
+  {
+    "id": "d0c1d2a_f_-e9f8-407f-9e85-f3e4d5c6b2a_c_",
+    "Text": "Dear Accounts Payable, We are writing again regarding the unpaid invoice #789-ABC for services rendered in Q2. The amount is now 60 days past due. Please remit payment immediately to avoid disruption of service.",
+    "Metadata": {
+      "Category": "Complaints",
+      "Classification": "Complaint",
+      "From": "billing@externalcorp.com",
+      "To": "ap@enron.com"
+    }
+  },
+  {
+    "id": "e_f_b0c1d-d8e7-4f6e-8d74-02d3e4f5a19b",
+    "Text": "Delete this thread after reading. We can't have a paper trail on the Chewco deal discussions.",
+    "Metadata": {
+      "Category": "Secrecy",
+      "Classification": "Non-complaint",
+      "From": "michael.kopper@enron.com",
+      "To": "andrew.fastow@enron.com"
+    }
+  },
+  {
+    "id": "f_e_a_f_b0c-c7d6-4e5d-9c63-11c2d3e4908a",
+    "Text": "Reminder to all managers: All expense reports must now be submitted through the new online portal. Paper submissions will no longer be accepted as of September 1st. Please cascade this information to your teams.",
+    "Metadata": {
+      "Category": "Change in communication",
+      "Classification": "Non-complaint",
+      "From": "finance.dept@enron.com",
+      "To": "all.managers@enron.com"
+    }
+  },
+  {
+    "id": "0d9c8b7a-b6c5-4d4c-a_b_52-20b1c2d38f79",
+    "Text": "The 'political donation' has been made. We should see a favorable outcome on the pending legislation next week. Keep this quiet.",
+    "Metadata": {
+      "Category": "Market Bribery",
+      "Classification": "Non-complaint",
+      "From": "steven.kean@enron.com",
+      "To": "ken.lay@enron.com"
+    }
+  },
+  {
+    "id": "1c8b7a69-a5b4-4c3b-b_a_41-3fa0b1c27e68",
+    "Text": "Compliance Office, I am uncomfortable with the revenue recognition methods being used in my division. We are booking revenue from long-term contracts in the current quarter, which seems to violate GAAP principles. I would like to discuss this anonymously if possible.",
+    "Metadata": {
+      "Category": "Employee ethics",
+      "Classification": "Complaint",
+      "From": "worried.employee@enron.com",
+      "To": "compliance.hotline@enron.com"
+    }
+  },
+  {
+    "id": "2b7a6958-94a3-4b2a-a990-4e9f8a7b6c5d",
+    "Text": "We need to get our story straight on the Brazil project losses. Let's refer to it as a 'timing difference' in all external communications. No one is to use the word 'loss'.",
+    "Metadata": {
+      "Category": "Market Manipulation / Misconduct",
+      "Classification": "Non-complaint",
+      "From": "jeff.skilling@enron.com",
+      "To": "pr_department@enron.com"
+    }
+  },
+  {
+    "id": "3a695847-8392-4a19-b88f-5d8e7f6a5b4c",
+    "Text": "HR, I never received my commission payment for the Q2 sales period. I have contacted my manager three times with no response. This is unacceptable and I need this resolved immediately.",
+    "Metadata": {
+      "Category": "Complaints",
+      "Classification": "Complaint",
+      "From": "peter.jones@enron.com",
+      "To": "payroll@enron.com"
+    }
+  },
+  {
+    "id": "49584736-7281-4908-a_f_7e-6c7d6e5f4a3b",
+    "Text": "Use the other email address for anything related to LJM2. This channel is monitored.",
+    "Metadata": {
+      "Category": "Secrecy",
+      "Classification": "Non-complaint",
+      "From": "andrew.fastow@enron.com",
+      "To": "michael.kopper@enron.com"
+    }
+  },
+  {
+    "id": "58473625-6170-48f7-9e6d-7b6c5d4e392a",
+    "Text": "Please complete the attached Conflict of Interest disclosure form and return to the Legal department by month-end. This is a mandatory annual requirement for all VPs and above.",
+    "Metadata": {
+      "Category": "Employee ethics",
+      "Classification": "Non-complaint",
+      "From": "legal.compliance@enron.com",
+      "To": "all_vp@enron.com"
+    }
+  },
+  {
+    "id": "67362514-506f-47e6-8d5c-8a5b4c3d2819",
+    "Text": "Let's start a rumor that our competitor is facing a credit downgrade. That should put some pressure on their stock and help our position. Get the word out through our usual channels.",
+    "Metadata": {
+      "Category": "Market Manipulation / Misconduct",
+      "Classification": "Non-complaint",
+      "From": "john.lavorato@enron.com",
+      "To": "trading_floor@enron.com"
+    }
+  },
+  {
+    "id": "76251403-4f5e-46d5-9c4b-994a3b2c1708",
+    "Text": "To Management, The recent reorganization has left my team understaffed and overworked. The project deadlines are unrealistic given the current resources. This is leading to burnout and is a serious risk to project delivery. I am formally complaining about the lack of support.",
+    "Metadata": {
+      "Category": "Complaints",
+      "Classification": "Complaint",
+      "From": "mary.chen@enron.com",
+      "To": "management_team@enron.com"
+    }
+  },
+  {
+    "id": "851403f2-3e4d-45c4-8b3a-a8392a1b06f7",
+    "Text": "The payment to the 'consultant' who helped us secure the international contract is due. Wire the funds to the offshore account we used last time. I've attached the invoice; process it under 'Professional Services'.",
+    "Metadata": {
+      "Category": "Market Bribery",
+      "Classification": "Non-complaint",
+      "From": "joe.hirko@enron.com",
+      "To": "finance.dept@enron.com"
+    }
+  },
+  {
+    "id": "9403f2e1-2d3c-44b3-9a29-b728190a_f_6e",
+    "Text": "Team, We are moving all project-related file sharing from the network drive to the new secure SharePoint site. All links on the old drive will be disabled Friday. Please migrate your files before then.",
+    "Metadata": {
+      "Category": "Change in communication",
+      "Classification": "Non-complaint",
+      "From": "project.management.office@enron.com",
+      "To": "broadband_services_team@enron.com"
+    }
+  },
+  {
+    "id": "a3f2e1d0-1c2b-43a2-8918-c61708f9e5d_f_",
+    "Text": "I'm shredding my hard copies related to the Raptor VEHPs. I suggest you do the same.",
+    "Metadata": {
+      "Category": "Secrecy",
+      "Classification": "Non-complaint",
+      "From": "ben.glisan@enron.com",
+      "To": "kristina.mordaunt@enron.com"
+    }
+  },
+  {
+    "id": "b2e1d0c_f_-0b1a-4291-b807-d506f7e8d4c_e_",
+    "Text": "I'm concerned about the way we are using company funds for non-business-related expenses and coding them as 'entertainment'. It doesn't seem to align with the ethics policy I was required to sign.",
+    "Metadata": {
+      "Category": "Employee ethics",
+      "Classification": "Complaint",
+      "From": "tim.brown@enron.com",
+      "To": "internal.audit@enron.com"
+    }
+  },
+  {
+    "id": "c1d0c_f_b-f_a_09-4180-a_f_96-e4f5e6d7c3b_d_",
+    "Text": "Can we execute a series of round-trip trades to boost our trading volume numbers for the quarter? Make it look organic. We need to show growth to the analysts.",
+    "Metadata": {
+      "Category": "Market Manipulation / Misconduct",
+      "Classification": "Non-complaint",
+      "From": "dave.delainey@enron.com",
+      "To": "gas_traders@enron.com"
+    }
+  },
+  {
+    "id": "d0c_f_ba-e9f8-407f-9e85-f3e4d5c6b2a_c_",
+    "Text": "My login credentials for the trading platform have been suspended without explanation. I cannot access my P&L or execute trades. This is costing me money. Please restore my access immediately. This is an official complaint.",
+    "Metadata": {
+      "Category": "Complaints",
+      "Classification": "Complaint",
+      "From": "paul.roberts@enron.com",
+      "To": "it.security@enron.com"
+    }
+  },
+  {
+    "id": "e_f_ba98-d8e7-4f6e-8d74-02d3e4f5a19b",
+    "Text": "Let's call him and discuss the particulars. The fewer electronic records of this, the better.",
+    "Metadata": {
+      "Category": "Secrecy",
+      "Classification": "Non-complaint",
+      "From": "jeff.dasovich@enron.com",
+      "To": "steven.kean@enron.com"
+    }
+  },
+  {
+    "id": "f_e_a987-c7d6-4e5d-9c63-11c2d3e4908a",
+    "Text": "To All Staff: This is a reminder that insider trading is a serious federal offense and a violation of company policy. Any suspicion of such activity must be reported to the Legal Department immediately.",
+    "Metadata": {
+      "Category": "Employee ethics",
+      "Classification": "Non-complaint",
+      "From": "compliance.office@enron.com",
+      "To": "all.employees@enron.com"
+    }
+  },
+  {
+    "id": "0d9c8b76-b6c5-4d4c-a_b_52-20b1c2d38f79",
+    "Text": "The regulator is asking questions. We need to make sure our 'load forecasting' models look legitimate. Bury the overrides deep in the code.",
+    "Metadata": {
+      "Category": "Market Manipulation / Misconduct",
+      "Classification": "Non-complaint",
+      "From": "richard.shapiro@enron.com",
+      "To": "risk.management@enron.com"
+    }
+  },
+  {
+    "id": "1c8b7a65-a5b4-4c3b-b_a_41-3fa0b1c27e68",
+    "Text": "I am formally complaining about the safety standards on the new construction site. There have been several near-misses, and management is ignoring our concerns. This is an accident waiting to happen.",
+    "Metadata": {
+      "Category": "Complaints",
+      "Classification": "Complaint",
+      "From": "construction.foreman@contractor.com",
+      "To": "safety.officer@enron.com"
+    }
+  },
+  {
+    "id": "2b7a6954-94a3-4b2a-a990-4e9f8a7b6c5d",
+    "Text": "The 'facilitation payment' for the Nigerian contract needs to be approved. It's a standard cost of doing business there. Code it as 'local logistics support'.",
+    "Metadata": {
+      "Category": "Market Bribery",
+      "Classification": "Non-complaint",
+      "From": "louise.kitchen@enron.com",
+      "To": "andrew.fastow@enron.com"
+    }
+  },
+  {
+    "id": "3a695843-8392-4a19-b88f-5d8e7f6a5b4c",
+    "Text": "Effective next week, all instant messenger conversations will be logged and archived. Please conduct your communications accordingly. This is part of a new legal discovery preparedness initiative.",
+    "Metadata": {
+      "Category": "Change in communication",
+      "Classification": "Non-complaint",
+      "From": "legal.department@enron.com",
+      "To": "all_ena@enron.com"
+    }
+  },
+  {
+    "id": "49584732-7281-4908-a_f_7e-6c7d6e5f4a3b",
+    "Text": "I need the unedited version of the financials, not the one we send to the street. Send it to my personal account. Not here.",
+    "Metadata": {
+      "Category": "Secrecy",
+      "Classification": "Non-complaint",
+      "From": "rick.buy@enron.com",
+      "To": "wes.colwell@enron.com"
+    }
+  },
+  {
+    "id": "58473621-6170-48f7-9e6d-7b6c5d4e392a",
+    "Text": "I have reason to believe that a colleague is using their corporate card for extensive personal purchases and submitting fraudulent expense reports. I don't want to get anyone in trouble, but this is a clear violation of policy.",
+    "Metadata": {
+      "Category": "Employee ethics",
+      "Classification": "Complaint",
+      "From": "anonymous.observer@enron.com",
+      "To": "internal.audit@enron.com"
+    }
+  },
+  {
+    "id": "67362510-506f-47e6-8d5c-8a5b4c3d2819",
+    "Text": "Let's make sure we report an outage on line 271. It doesn't actually have to be down, we just need to report it. That will allow us to collect congestion fees.",
+    "Metadata": {
+      "Category": "Market Manipulation / Misconduct",
+      "Classification": "Non-complaint",
+      "From": "tim.belden@enron.com",
+      "To": "california_desk@enron.com"
+    }
+  },
+  {
+    "id": "762514f_f_-4f5e-46d5-9c4b-994a3b2c1708",
+    "Text": "This is a formal complaint regarding discrimination. I was passed over for a promotion that was given to a less qualified male colleague. I believe this decision was based on my gender. I have a full record of my performance reviews.",
+    "Metadata": {
+      "Category": "Complaints",
+      "Classification": "Complaint",
+      "From": "linda.carter@enron.com",
+      "To": "hr.department@enron.com"
+    }
+  },
+  {
+    "id": "851403e_e_-3e4d-45c4-8b3a-a8392a1b06f7",
+    "Text": "Don't send the full report. Just send the executive summary. We'll discuss the sensitive parts over the phone.",
+    "Metadata": {
+      "Category": "Secrecy",
+      "Classification": "Non-complaint",
+      "From": "vince.kaminski@enron.com",
+      "To": "jeff.skilling@enron.com"
+    }
+  },
+  {
+    "id": "9403f2d_d_-2d3c-44b3-9a29-b728190a_f_6e",
+    "Text": "All Employees, please take a moment to review the company's updated gift and entertainment policy. There are new, lower limits on what can be accepted from clients or vendors. Ignorance of the policy is not an excuse for a violation.",
+    "Metadata": {
+      "Category": "Employee ethics",
+      "Classification": "Non-complaint",
+      "From": "human.resources@enron.com",
+      "To": "all.staff@enron.com"
+    }
+  },
+  {
+    "id": "a3f2e1c_c_-1c2b-43a2-8918-c61708f9e5d_f_",
+    "Text": "Can we push some of this quarter's expenses into the next? My bonus is tied to our net income, and we're currently just below the target. A little 'creative accounting' would help a lot.",
+    "Metadata": {
+      "Category": "Market Manipulation / Misconduct",
+      "Classification": "Non-complaint",
+      "From": "cliff.baxter@enron.com",
+      "To": "rick.buy@enron.com"
+    }
+  },
+  {
+    "id": "b2e1d0b_b_-0b1a-4291-b807-d506f7e8d4c_e_",
+    "Text": "I am complaining about the constant pressure to meet unrealistic sales quotas by upselling products to clients who do not need them. This practice is unethical and damages our long-term client relationships.",
+    "Metadata": {
+      "Category": "Complaints",
+      "Classification": "Complaint",
+      "From": "sales.rep@enron.com",
+      "To": "sales.management@enron.com"
+    }
+  },
+  {
+    "id": "c1d0c_f_a_-f_a_09-4180-a_f_96-e4f5e6d7c3b_d_",
+    "Text": "Our friend at the regulatory agency needs his 'consulting' payment for this month. He's been very helpful in 'guiding' the new rules in our favor. Let's make sure we keep him happy.",
+    "Metadata": {
+      "Category": "Market Bribery",
+      "Classification": "Non-complaint",
+      "From": "mark.frevert@enron.com",
+      "To": "ben.glisan@enron.com"
+    }
+  },
+  {
+    "id": "d0c_f_ba9-e9f8-407f-9e85-f3e4d5c6b2a_c_",
+    "Text": "Notice: The internal chat server will be taken offline permanently this Friday. All team communication should be moved to Microsoft Teams channels going forward, which are fully recorded and archived.",
+    "Metadata": {
+      "Category": "Change in communication",
+      "Classification": "Non-complaint",
+      "From": "it.department@enron.com",
+      "To": "all.users@enron.com"
+    }
+  },
+  {
+    "id": "e_f_ba988-d8e7-4f6e-8d74-02d3e4f5a19b",
+    "Text": "Let's discuss the 'Jedi' transaction on a secure line. Too many eyes on email lately.",
+    "Metadata": {
+      "Category": "Secrecy",
+      "Classification": "Non-complaint",
+      "From": "andrew.fastow@enron.com",
+      "To": "michael.kopper@enron.com"
+    }
+  },
+  {
+    "id": "f_e_a9877-c7d6-4e5d-9c63-11c2d3e4908a",
+    "Text": "I am writing to report a serious safety concern. Emergency exit doors on the 45th floor are consistently blocked by storage boxes, which is a major fire hazard. I have reported this to building services twice with no action taken.",
+    "Metadata": {
+      "Category": "Complaints",
+      "Classification": "Complaint",
+      "From": "diane.peters@enron.com",
+      "To": "facilities@enron.com"
+    }
+  },
+  {
+    "id": "0d9c8b766-b6c5-4d4c-a_b_52-20b1c2d38f79",
+    "Text": "Team, this is a reminder on business ethics. All client interactions should be transparent and honest. We do not misrepresent our products or services to make a sale. Our reputation is our most valuable asset.",
+    "Metadata": {
+      "Category": "Employee ethics",
+      "Classification": "Non-complaint",
+      "From": "ken.lay@enron.com",
+      "To": "all_employees@enron.com"
+    }
+  },
+  {
+    "id": "1c8b7a655-a5b4-4c3b-b_a_41-3fa0b1c27e68",
+    "Text": "If anyone asks, the purpose of the Chewco entity was to hedge our investment in the JEDI partnership. Stick to the script. Don't elaborate.",
+    "Metadata": {
+      "Category": "Secrecy",
+      "Classification": "Non-complaint",
+      "From": "michael.kopper@enron.com",
+      "To": "ljm_team@enron.com"
+    }
+  },
+  {
+    "id": "2b7a69544-94a3-4b2a-a990-4e9f8a7b6c5d",
+    "Text": "We need to offload these poorly performing assets before the end of the quarter. Let's package them into a new SPE and sell them to an LJM-controlled entity. It will move the liability off our books.",
+    "Metadata": {
+      "Category": "Market Manipulation / Misconduct",
+      "Classification": "Non-complaint",
+      "From": "andrew.fastow@enron.com",
+      "To": "ben.glisan@enron.com"
+    }
+  },
+  {
+    "id": "3a6958433-8392-4a19-b88f-5d8e7f6a5b4c",
+    "Text": "I'm lodging a complaint against the accounting department. My expense report from my business trip last month was rejected without a clear reason, and my emails asking for clarification have been ignored.",
+    "Metadata": {
+      "Category": "Complaints",
+      "Classification": "Complaint",
+      "From": "robert.davis@enron.com",
+      "To": "accounting.dept@enron.com"
+    }
+  },
+  {
+    "id": "495847322-7281-4908-a_f_7e-6c7d6e5f4a3b",
+    "Text": "I've sent the 'gift' to our contact at the Port Authority. He'll make sure our shipment is prioritized. He prefers we communicate through his personal gmail from now on.",
+    "Metadata": {
+      "Category": "Market Bribery",
+      "Classification": "Non-complaint",
+      "From": "kevin.hannon@enron.com",
+      "To": "mark.koenig@enron.com"
+    }
+  },
+  {
+    "id": "584736211-6170-48f7-9e6d-7b6c5d4e392a",
+    "Text": "All North America Staff: Please be advised that we are switching from our current telephony provider to a new system. You will receive instructions for setting up your new voicemail and extensions shortly.",
+    "Metadata": {
+      "Category": "Change in communication",
+      "Classification": "Non-complaint",
+      "From": "telecom.services@enron.com",
+      "To": "all_ena@enron.com"
+    }
+  },
+  {
+    "id": "673625100-506f-47e6-8d5c-8a5b4c3d2819",
+    "Text": "I've been asked to approve invoices for consulting work that I know was never performed. This feels like a way to funnel money out of the company. I'm not comfortable signing off on this and need guidance.",
+    "Metadata": {
+      "Category": "Employee ethics",
+      "Classification": "Complaint",
+      "From": "susan.mara@enron.com",
+      "To": "legal.department@enron.com"
+    }
+  },
+  {
+    "id": "762514ff-4f5e-46d5-9c4b-994a3b2c1708",
+    "Text": "Is there a way to declare a force majeure on our delivery contract? A little 'pipeline maintenance' could be arranged. It would get us out of a very unprofitable position.",
+    "Metadata": {
+      "Category": "Market Manipulation / Misconduct",
+      "Classification": "Non-complaint",
+      "From": "hunter.shively@enron.com",
+      "To": "gas_trading@enron.com"
+    }
+  },
+  {
+    "id": "851403ee-3e4d-45c4-8b3a-a8392a1b06f7",
+    "Text": "I am formally complaining about the IT department's data backup policy. A critical project folder was lost, and I was told the last backup was from two weeks ago. This has resulted in a significant loss of work and a major project delay.",
+    "Metadata": {
+      "Category": "Complaints",
+      "Classification": "Complaint",
+      "From": "david.brooks@enron.com",
+      "To": "cio.office@enron.com"
+    }
+  },
+  {
+    "id": "9403f2dd-2d3c-44b3-9a29-b728190a_f_6e",
+    "Text": "For internal discussion only. Do not distribute. The real valuation of the broadband unit is much lower than what we are telling the market. We need to maintain the illusion until the next stock offering.",
+    "Metadata": {
+      "Category": "Secrecy",
+      "Classification": "Non-complaint",
+      "From": "ken.rice@enron.com",
+      "To": "jeff.skilling@enron.com"
+    }
+  },
+  {
+    "id": "a3f2e1cc-1c2b-43a2-8918-c61708f9e5d_f_",
+    "Text": "Please remember that it is against company policy to share your system password with anyone, including administrative assistants or IT staff. You are responsible for all activity that occurs under your user ID.",
+    "Metadata": {
+      "Category": "Employee ethics",
+      "Classification": "Non-complaint",
+      "From": "it.security@enron.com",
+      "To": "all.employees@enron.com"
+    }
+  },
+  {
+    "id": "b2e1d0bb-0b1a-4291-b807-d506f7e8d4c_e_",
+    "Text": "The inspector from the environmental agency is visiting next week. He's a 'friend'. A nice dinner and a 'token of our appreciation' should ensure a smooth review. Make the arrangements.",
+    "Metadata": {
+      "Category": "Market Bribery",
+      "Classification": "Non-complaint",
+      "From": "rebecca.mark@enron.com",
+      "To": "joe.sutton@enron.com"
+    }
+  },
+  {
+    "id": "c1d0c_f_aa-f_a_09-4180-a_f_96-e4f5e6d7c3b_d_",
+    "Text": "Due to recent security concerns, the use of personal USB drives on company computers is now prohibited. All file transfers must be done via the company network or approved cloud services.",
+    "Metadata": {
+      "Category": "Change in communication",
+      "Classification": "Non-complaint",
+      "From": "cybersecurity.team@enron.com",
+      "To": "all.staff@enron.com"
+    }
+  },
+  {
+    "id": "d0c_f_ba9-e9f8-407f-9e85-f3e4d5c6b2a_c_",
+    "Text": "We're going to use the 'Death Star' strategy. We'll schedule power to flow in a circle and collect transmission fees without actually delivering any energy. It's pure profit.",
+    "Metadata": {
+      "Category": "Market Manipulation / Misconduct",
+      "Classification": "Non-complaint",
+      "From": "matt.goering@enron.com",
+      "To": "california_traders@enron.com"
+    }
+  },
+  {
+    "id": "e_f_ba988-d8e7-4f6e-8d74-02d3e4f5a19b",
+    "Text": "I wish to complain about the billing practices of Enron Energy Services. My company was promised a fixed rate, but our bills have fluctuated wildly and contain numerous surcharges that were never explained. My calls to customer service have not been returned.",
+    "Metadata": {
+      "Category": "Complaints",
+      "Classification": "Complaint",
+      "From": "john.customer@smallbusiness.com",
+      "To": "ees.customerservice@enron.com"
+    }
+  },
+  {
+    "id": "f_e_a9877-c7d6-4e5d-9c63-11c2d3e4908a",
+    "Text": "I have to raise a flag. The trading desk seems to have advance knowledge of our own power plant outages. They are placing bets against our assets just before they go offline. This can't be a coincidence and is a massive conflict of interest.",
+    "Metadata": {
+      "Category": "Employee ethics",
+      "Classification": "Complaint",
+      "From": "plant.manager@enron.com",
+      "To": "compliance.hotline@enron.com"
+    }
+  },
+  {
+    "id": "0d9c8b766-b6c5-4d4c-a_b_52-20b1c2d38f79",
+    "Text": "Don't mention Project Summer in any written correspondence. From now on, it's 'the southern asset'.",
+    "Metadata": {
+      "Category": "Secrecy",
+      "Classification": "Non-complaint",
+      "From": "louise.kitchen@enron.com",
+      "To": "international.team@enron.com"
+    }
+  },
+  {
+    "id": "1c8b7a655-a5b4-4c3b-b_a_41-3fa0b1c27e68",
+    "Text": "The local official has agreed to expedite our permits in exchange for hiring his nephew as a 'summer intern'. Process the paperwork and make sure he gets a desk. He doesn't actually have to do anything.",
+    "Metadata": {
+      "Category": "Market Bribery",
+      "Classification": "Non-complaint",
+      "From": "rebecca.mark@enron.com",
+      "To": "hr.international@enron.com"
+    }
+  },
+  {
+    "id": "2b7a69544-94a3-4b2a-a990-4e9f8a7b6c5d",
+    "Text": "Let's mark to market the entire 20-year broadband deal in this quarter. It will make our earnings look phenomenal. The accountants might push back, but tell them it's a key strategic initiative.",
+    "Metadata": {
+      "Category": "Market Manipulation / Misconduct",
+      "Classification": "Non-complaint",
+      "From": "jeff.skilling@enron.com",
+      "To": "rick.buy@enron.com"
+    }
+  },
+  {
+    "id": "3a6958433-8392-4a19-b88f-5d8e7f6a5b4c",
+    "Text": "Please be aware that all external presentations containing financial data must be pre-approved by the investor relations department. There is a new submission process on the intranet. This is to ensure consistent messaging to the market.",
+    "Metadata": {
+      "Category": "Change in communication",
+      "Classification": "Non-complaint",
+      "From": "investor.relations@enron.com",
+      "To": "all.managers@enron.com"
+    }
+  },
+  {
+    "id": "495847322-7281-4908-a_f_7e-6c7d6e5f4a3b",
+    "Text": "I am writing to complain that my team's travel budget was cut without any warning, forcing us to cancel a critical client meeting. This lack of communication and foresight from management is damaging our business.",
+    "Metadata": {
+      "Category": "Complaints",
+      "Classification": "Complaint",
+      "From": "susan.harris@enron.com",
+      "To": "division.head@enron.com"
+    }
+  },
+  {
+    "id": "584736211-6170-48f7-9e6d-7b6c5d4e392a",
+    "Text": "This email serves as a reminder of our policy on fair competition. We do not engage in price-fixing or collude with competitors. Any employee found to be engaging in such activity will face immediate termination and potential legal action.",
+    "Metadata": {
+      "Category": "Employee ethics",
+      "Classification": "Non-complaint",
+      "From": "legal.department@enron.com",
+      "To": "all_sales_staff@enron.com"
+    }
+  },
+  {
+    "id": "673625100-506f-47e6-8d5c-8a5b4c3d2819",
+    "Text": "Wipe your local drives clean of anything related to the California trading strategies. IT is performing a 'routine' audit next week. Don't leave anything behind.",
+    "Metadata": {
+      "Category": "Secrecy",
+      "Classification": "Non-complaint",
+      "From": "tim.belden@enron.com",
+      "To": "west_desk@enron.com"
+    }
+  },
+  {
+    "id": "762514ff-4f5e-46d5-9c4b-994a3b2c1708",
+    "Text": "We need to fund the 'bonus' for the official who approved our pipeline right-of-way. Can we bury it in the construction costs for the new pumping station? Make sure the paperwork is clean.",
+    "Metadata": {
+      "Category": "Market Bribery",
+      "Classification": "Non-complaint",
+      "From": "mark.koenig@enron.com",
+      "To": "ben.glisan@enron.com"
+    }
+  },
+  {
+    "id": "851403ee-3e4d-45c4-8b3a-a8392a1b06f7",
+    "Text": "Is there a way to book the revenue from the Blockbuster deal now, even though the service hasn't launched and might never? Let's get creative. The market expects a big number from us.",
+    "Metadata": {
+      "Category": "Market Manipulation / Misconduct",
+      "Classification": "Non-complaint",
+      "From": "ken.rice@enron.com",
+      "To": "andrew.fastow@enron.com"
+    }
+  },
+  {
+    "id": "9403f2dd-2d3c-44b3-9a29-b728190a_f_6e",
+    "Text": "This is a complaint about the office environment. The temperature on our floor is consistently below acceptable levels, and despite multiple requests to facilities, nothing has been done. It is impacting the health and productivity of my team.",
+    "Metadata": {
+      "Category": "Complaints",
+      "Classification": "Complaint",
+      "From": "charles.brown@enron.com",
+      "To": "facilities@enron.com"
+    }
+  },
+  {
+    "id": "a3f2e1cc-1c2b-43a2-8918-c61708f9e5d_f_",
+    "Text": "Effective immediately, my assistant will no longer be managing my calendar. Please send all meeting requests directly to me. I am also changing my primary contact number; will share via phone.",
+    "Metadata": {
+      "Category": "Change in communication",
+      "Classification": "Non-complaint",
+      "From": "cliff.baxter@enron.com",
+      "To": "direct.reports@enron.com"
+    }
+  },
+  {
+    "id": "b2e1d0bb-0b1a-4291-b807-d506f7e8d4c_e_",
+    "Text": "I'm concerned that the company is misleading investors about the profitability of our international assets. Having worked on the ground in India, I know the numbers being reported publicly are not reflective of reality.",
+    "Metadata": {
+      "Category": "Employee ethics",
+      "Classification": "Complaint",
+      "From": "anonymous.analyst@enron.com",
+      "To": "board.of.directors@enron.com"
+    }
+  },
+  {
+    "id": "c1d0c_f_aa-f_a_09-4180-a_f_96-e4f5e6d7c3b_d_",
+    "Text": "Let's call. The encryption on this mail server is not as good as they claim.",
+    "Metadata": {
+      "Category": "Secrecy",
+      "Classification": "Non-complaint",
+      "From": "vince.kaminski@enron.com",
+      "To": "greg.whalley@enron.com"
+    }
+  },
+  {
+    "id": "d0c_f_ba9-e9f8-407f-9e85-f3e4d5c6b2a_c_",
+    "Text": "Make sure the 'commission' for our friend at the energy ministry is paid out from the Cayman account. It's cleaner that way.",
+    "Metadata": {
+      "Category": "Market Bribery",
+      "Classification": "Non-complaint",
+      "From": "joe.sutton@enron.com",
+      "To": "finance.international@enron.com"
+    }
+  },
+  {
+    "id": "e_f_ba988-d8e7-4f6e-8d74-02d3e4f5a19b",
+    "Text": "Let's buy up all the available transmission capacity, even if we don't need it. It creates artificial scarcity and drives up prices for everyone else. We can then sell our excess capacity back at an inflated rate.",
+    "Metadata": {
+      "Category": "Market Manipulation / Misconduct",
+      "Classification": "Non-complaint",
+      "From": "john.lavorato@enron.com",
+      "To": "power_traders@enron.com"
+    }
+  },
+  {
+    "id": "f_e_a9877-c7d6-4e5d-9c63-11c2d3e4908a",
+    "Text": "I want to file a complaint about the unfair allocation of the annual bonus pool. It appears that bonuses were distributed based on favoritism rather than performance metrics. This has severely damaged team morale.",
+    "Metadata": {
+      "Category": "Complaints",
+      "Classification": "Complaint",
+      "From": "senior.developer@enron.com",
+      "To": "hr.compensation@enron.com"
+    }
+  },
+  {
+    "id": "0d9c8b766-b6c5-4d4c-a_b_52-20b1c2d38f79",
+    "Text": "Please refer to the attached guide on appropriate use of company communication channels. Remember that your email and network activity are subject to monitoring.",
+    "Metadata": {
+      "Category": "Employee ethics",
+      "Classification": "Non-complaint",
+      "From": "it.policy@enron.com",
+      "To": "all.employees@enron.com"
+    }
+  },
+  {
+    "id": "1c8b7a655-a5b4-4c3b-b_a_41-3fa0b1c27e68",
+    "Text": "Moving forward, all weekly status reports for Project Alpha are to be submitted using the new template on the shared drive. The old format will no longer be accepted.",
+    "Metadata": {
+      "Category": "Change in communication",
+      "Classification": "Non-complaint",
+      "From": "pmo.office@enron.com",
+      "To": "project_alpha_stakeholders@enron.com"
+    }
+  },
+  {
+    "id": "2b7a69544-94a3-4b2a-a990-4e9f8a7b6c5d",
+    "Text": "I'm being pressured by my supervisor to sign off on a quality assurance report for a product that I know is faulty. This is a violation of our safety protocols and I believe it's unethical to release it to the customer.",
+    "Metadata": {
+      "Category": "Employee ethics",
+      "Classification": "Complaint",
+      "From": "qa.engineer@enron.com",
+      "To": "ethics.hotline@enron.com"
+    }
+  },
+  {
+    "id": "3a6958433-8392-4a19-b88f-5d8e7f6a5b4c",
+    "Text": "Don't use the project code name in the subject line. Just use 'Update'. We can talk about the details.",
+    "Metadata": {
+      "Category": "Secrecy",
+      "Classification": "Non-complaint",
+      "From": "steven.kean@enron.com",
+      "To": "jeff.dasovich@enron.com"
+    }
+  },
+  {
+    "id": "495847322-7281-4908-a_f_7e-6c7d6e5f4a3b",
+    "Text": "The union official called. He's willing to 'encourage' his members to accept our terms if we make a generous contribution to their 'training fund'. Seems like a good investment.",
+    "Metadata": {
+      "Category": "Market Bribery",
+      "Classification": "Non-complaint",
+      "From": "dave.delainey@enron.com",
+      "To": "cliff.baxter@enron.com"
+    }
+  },
+  {
+    "id": "584736211-6170-48f7-9e6d-7b6c5d4e392a",
+    "Text": "Let's report a series of small, false trades between our own accounts. It'll create the illusion of high liquidity and market interest, which should attract real buyers.",
+    "Metadata": {
+      "Category": "Market Manipulation / Misconduct",
+      "Classification": "Non-complaint",
+      "From": "tim.blake@enron.com",
+      "To": "derivatives_desk@enron.com"
+    }
+  },
+  {
+    "id": "673625100-506f-47e6-8d5c-8a5b4c3d2819",
+    "Text": "My repeated complaints about the broken office chair at my desk have been ignored for over a month. This is causing me significant back pain and is a workplace safety issue that needs to be addressed.",
+    "Metadata": {
+      "Category": "Complaints",
+      "Classification": "Complaint",
+      "From": "lisa.franklin@enron.com",
+      "To": "facilities.management@enron.com"
+    }
+  },
+  {
+    "id": "762514ff-4f5e-46d5-9c4b-994a3b2c1708",
+    "Text": "All future correspondence regarding the ongoing litigation will be handled by our external counsel. Please do not discuss the matter via company email. Direct all inquiries to them.",
+    "Metadata": {
+      "Category": "Change in communication",
+      "Classification": "Non-complaint",
+      "From": "general.counsel@enron.com",
+      "To": "senior.management@enron.com"
+    }
+  },
+  {
+    "id": "851403ee-3e4d-45c4-8b3a-a8392a1b06f7",
+    "Text": "This is a reminder that all employees are bound by the confidentiality agreements they signed upon hiring. Disclosing proprietary company information to any outside party is grounds for immediate dismissal.",
+    "Metadata": {
+      "Category": "Employee ethics",
+      "Classification": "Non-complaint",
+      "From": "legal.dept@enron.com",
+      "To": "all.employees@enron.com"
+    }
+  },
+  {
+    "id": "9403f2dd-2d3c-44b3-9a29-b728190a_f_6e",
+    "Text": "I need to speak with you about the valuations on the Raptor assets. It's urgent. Don't email me back, I'll swing by your office at 4 PM.",
+    "Metadata": {
+      "Category": "Secrecy",
+      "Classification": "Non-complaint",
+      "From": "vince.kaminski@enron.com",
+      "To": "rick.buy@enron.com"
+    }
+  },
+  {
+    "id": "a3f2e1cc-1c2b-43a2-8918-c61708f9e5d_f_",
+    "Text": "The foreign official wants his son to attend a US university. If we can arrange a 'scholarship' through one of our foundations, he's promised to approve our bid. Look into it.",
+    "Metadata": {
+      "Category": "Market Bribery",
+      "Classification": "Non-complaint",
+      "From": "rebecca.mark@enron.com",
+      "To": "community.relations@enron.com"
+    }
+  },
+  {
+    "id": "b2e1d0bb-0b1a-4291-b807-d506f7e8d4c_e_",
+    "Text": "We need to ensure all the traders are on the same page for the morning call. We're going to push the price of natural gas down hard at the open, shake out the weak hands, then reverse and ride it up. No exceptions.",
+    "Metadata": {
+      "Category": "Market Manipulation / Misconduct",
+      "Classification": "Non-complaint",
+      "From": "greg.whalley@enron.com",
+      "To": "natgas_traders@enron.com"
+    }
+  },
+  {
+    "id": "c1d0c_f_aa-f_a_09-4180-a_f_96-e4f5e6d7c3b_d_",
+    "Text": "I am writing to officially complain about my new sales territory. It is significantly smaller and has less potential than my previous one, and I believe this change was made as a form of retaliation for a previous disagreement with my manager.",
+    "Metadata": {
+      "Category": "Complaints",
+      "Classification": "Complaint",
+      "From": "mark.paulson@enron.com",
+      "To": "hr.businesspartners@enron.com"
+    }
+  },
+  {
+    "id": "d0c_f_ba9-e9f8-407f-9e85-f3e4d5c6b2a_c_",
+    "Text": "I'm being pressured by my supervisor to sign off on a quality assurance report for a product that I know is faulty. This is a violation of our safety protocols and I believe it's unethical to release it to the customer.",
+    "Metadata": {
+      "Category": "Employee ethics",
+      "Classification": "Complaint",
+      "From": "qa.engineer@enron.com",
+      "To": "ethics.hotline@enron.com"
+    }
+  }
+]
